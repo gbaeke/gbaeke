@@ -90,11 +90,11 @@ OpenAI realtime audio with WebRTC.
 ## ✍️ Latest from my blog
 
 <!-- BLOG-POST-LIST:START -->
+- [An agent in Teams and on the web with Azure Bot Service](https://baeke.info/2026/12/10/a-deep-agent-in-teams-and-on-the-web-with-azure-bot-service/)
 - [Deep Agents with Azure Container Apps sandboxes](https://baeke.info/2026/11/30/deep-agents-with-azure-container-apps-sandboxes/)
 - [Human in the loop with Deep Agents](https://baeke.info/2026/11/30/human-in-the-loop-with-deep-agents/)
 - [One agent, three protocols on Foundry Hosted Agents](https://baeke.info/2026/11/26/one-agent-three-protocols-on-foundry-hosted-agents/)
 - [An AI agent on Kubernetes from one YAML file](https://baeke.info/2026/11/23/an-ai-agent-on-kubernetes-from-one-yaml-file/)
-- [Notes of the week: knowledge graphs for agents, one gateway for models and tools, and agents on your own compute](https://baeke.info/2026/11/23/notes-of-the-week-knowledge-graphs-for-agents-one-gateway-for-models-and-tools-and-agents-on-your-own-compute/)
 <!-- BLOG-POST-LIST:END -->
 
 <div align="center">
